@@ -22,14 +22,14 @@ if(driving_age>=18 and has_licensed):print("You can drive freely")
 elif not has_licensed:print("You need license first")
 else:print("You need to be above 18+ for driving")
 
-driver_age=11
-driver_licensed=True
-driver_vehicle=True
+driver_age=28
+driver_licensed=False
+driver_vehicle=False
 if(driver_age>18 and driver_licensed and driver_vehicle):print("NO FINE!!!HAPPY JOURNEY")
 elif(driver_age>18 and not driver_licensed and driver_vehicle):print("ALERT!!!NO LICENSE FINE AMOUNT:Rs:1000/-")
 elif(driver_age>18 and driver_licensed and not driver_vehicle):print("BIKE IS NOT YOURS!!! FINE AMOUNT: Rs:500/-")
 elif(driver_age<18):print("ARREST HIM")
-else:print("you are not eligible for ARREST and FINE")
+else:print("!!!!HAPPY!!!!you are not eligible for ARREST and FINE")
 
 
 
@@ -40,3 +40,13 @@ if(retirement_age>60):
         print("PENSION will start")
     else:print("PENSION cannot get start")
 else:print("YOU are yet to be RETIRED")
+
+
+visa_application_age=17
+visa_applied=True
+document_submitted=True
+if(visa_application_age>18 and visa_applied and document_submitted):print("HAPPY JOURNEY")
+elif(visa_application_age<18 and visa_applied and document_submitted):print("BETTER LUCK NEXT YEAR as you are under 18")
+elif(visa_application_age>18 and not visa_applied and document_submitted):print("PLEASE APPLY UK VISA")
+elif(visa_application_age>18 and visa_applied and not document_submitted):print("PLEASE SUBMIT DOCUMENT")
+else:print("NOT ELIGIBLE FOR UK TRAVEL")
