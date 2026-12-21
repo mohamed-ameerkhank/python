@@ -16,7 +16,7 @@ print("Updated Marks:",marks)
 coordinates = (10, 20, 30)
 print(type(coordinates))
 print("coordinates:",coordinates)
-coordinates(0)==15
+#coordinates(0)==15
 print("Updated coordinates:",coordinates)
 numbers = {10, 20, 30, 10}
 print("Numbers:", numbers)
@@ -29,3 +29,14 @@ student={
 }
 print(student["name"])
 print(type(student))
+
+
+a=5
+b=10
+print("O/P of A and B:",a&b)
+print("O/P of A OR B:",a|b)
+print("O/P of A XOR B:",a^b)
+print("O/P of ~A:",~a)
+c=10
+print("O/P of C>>1:",c>>1)
+print("O/P of C<<1:",c<<1)
