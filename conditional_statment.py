@@ -30,3 +30,13 @@ elif(driver_age>18 and not driver_licensed and driver_vehicle):print("ALERT!!!NO
 elif(driver_age>18 and driver_licensed and not driver_vehicle):print("BIKE IS NOT YOURS!!! FINE AMOUNT: Rs:500/-")
 elif(driver_age<18):print("ARREST HIM")
 else:print("you are not eligible for ARREST and FINE")
+
+
+
+retirement_age=51
+alive_status=False
+if(retirement_age>60):
+    if(alive_status):
+        print("PENSION will start")
+    else:print("PENSION cannot get start")
+else:print("YOU are yet to be RETIRED")
