@@ -1,11 +1,10 @@
 def welcome():
     print("Welcome to Python Programming!")
-    
+#calling the function   
 welcome()
 
 def thankyou(name):
     print("Thank you:",name)
-
 thankyou("Ameer")
 thankyou("Khan")
 thankyou("Mohamed")
@@ -15,7 +14,6 @@ thankyou("Mohamed")
 def student_details(name,age):
     print("My name is", name)
     print("My age is",age)
-    
 student_details("Ameer",25)
 
 
@@ -148,3 +146,21 @@ def employee_details(**form_details):
     print("Name:",form_details["name"])
     
 employee_details(name="Ameer", department="IT",salary=5000)
+
+
+
+#What does terminating a function mean?
+#Terminating a function means stopping its execution.
+
+#When Python encounters return, it:
+#1. Immediately stops executing the current function.
+#2. Sends the returned value back to the place where the function was called.
+#3. Ignores any statements written after that return inside the function.
+
+
+def library():
+    print("Book")
+    return print("Computer")
+    print("Printer")
+    
+library()

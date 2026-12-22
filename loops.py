@@ -41,7 +41,7 @@ for j in range (1,100):
     else:print("Print the number:",j)
     
     
-#while loop
+#while loop executes until the condition become false
 i = 1
 while i <= 5:
     print(i)
@@ -68,7 +68,7 @@ while i<=20:
 
 
 #break statement - completely stop the loop at the give condition
-# Break 5 will get skipped
+# iteration 5 the code will get stop
 for i in range(1,100):
     if i==5:
         break
