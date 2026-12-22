@@ -66,8 +66,85 @@ def calculate_area(length, width=5):
 total=calculate_area(10)
 print("Length * Width =",total)
 
-
-
-#overrides the default values
+#overrides the default values-So far, you've passed arguments based on their position
 total=calculate_area(10,8)
 print("Length * Width =",total)
+
+#Python also allows you to pass arguments using parameter names
+def employee(name, salary, department):
+    print(name, salary, department)
+    
+employee(department = "IT",name = "Ameer",salary = 50000)
+
+
+#Local and Global variable
+number = 50
+
+def calculate():
+    number = 100
+    print("Inside function:", number)
+
+calculate()
+
+print("Outside function:", number)
+
+
+
+#defining the function to use the global variable 
+x = 10
+
+def test():
+    global x
+    x = x + 5
+
+test()
+
+print(x)
+
+
+score = 20
+
+def update_score():
+    global score
+    score = score * 2
+    print("Inside:", score)
+
+update_score()
+
+print("Outside:", score)
+
+
+#*args
+
+def add(*numbers):
+    print(numbers)
+    
+add(10,20,30,40,50)
+
+#args accepts mulitple positional arguments 
+def multiply(*numbers):
+   total =1
+   for n in numbers:
+       total = total*n
+   return total
+outcome=multiply(2,3,4)
+print(outcome)
+
+#kwargs accepts multiple keyword arguments
+
+def student(**details):
+    print(details)
+
+student(name="Ameer", age=25, course="Python")
+
+def student(**details):
+    print("Name:", details["name"])
+    print("Age:", details["age"])
+    print("Course:", details["course"])
+
+student(name="Ameer", age=25, course="Python")
+
+def employee_details(**form_details):
+    print("Name:",form_details["name"])
+    
+employee_details(name="Ameer", department="IT",salary=5000)
