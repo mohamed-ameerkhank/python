@@ -5,8 +5,15 @@ for i in range(10):
         print("Sequence:",i)
       
     }
-    print("Python")
+print("Python") #came out of the loop and print below the Sequence
 
+#odd number -> range(start, stop, step)
+for o in range (3,21,3):
+    print("ODD NUMBERS:",o)
+#even number -> range(start, stop, step)
+for f in range(2,21,2):
+    print("Shorter Approach:",f)
+    
 #Multiplication table 
 for t in range(1,11):
     {
@@ -17,15 +24,12 @@ for t in range(1,11):
 for e in range(1,100):
     if e%2==0:
         print("Even numbers:",e)
-        
-for f in range(2,21,2):
-    print("Shorter Approach:",f)
     
 # Print all odd numbers
 for n in range(1,100):
     if n%2!=0:print("Odd Numbers Correct:",n)
 
-
+#divisable by 3 and 5
 for d in range(1,100):
     if d%3==0 and d%5==0:print("Number divisible by 3 and 5:", d)
     
@@ -51,7 +55,7 @@ while i <= 10:
 
 
 #Reverse the priting order from back   
-i =5
+i=5
 while i>=1:
     print(i)
     i-=1
@@ -64,19 +68,21 @@ while i<=20:
 
 
 #break statement - completely stop the loop at the give condition
+# Break 5 will get skipped
 for i in range(1,100):
     if i==5:
         break
-    print(i)
+    print("Break:", i)
     
 #continue statement - skips only the current iteration provided and move to next iteration
+# Only 5th iteration is skipped and rest all will be iterated
 for i in range(1,10):
     if i==5:
         continue
     print("Continue",i)
 
-
-
-for i in range (1,10):
+#outer loop and inner loop - nested loop concept
+#outer loop iterates 3 times when the inner loop executes once its iteration
+for i in range (1,4):
     for j in range (1,4):
         print(i,j)
