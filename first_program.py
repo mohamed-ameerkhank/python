@@ -30,7 +30,7 @@ student={
 print(student["name"])
 print(type(student))
 
-
+#Bitwise operator deals with O and 1 of no's
 a=5
 b=10
 print("O/P of A and B:",a&b)
