@@ -96,4 +96,7 @@ print(robot["type"])
 print(robot["year"])
 robot["battery"]=100
 print("BATTERY UPDATED:",robot)
+robot.pop("year")
+del robot["type"]
+robot.clear()
 
