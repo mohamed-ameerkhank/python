@@ -13,6 +13,7 @@ print(("New lines can be created with a \ and the letter n"))
 
 # input function and string concetenation
 your_name=input("What's your name?")
+print(type(your_name))
 print("Entered Name:",your_name)
 
 print("Entered Age:"+input("What is your age?"))
