@@ -62,17 +62,68 @@ else:
     
 #Logical operator - start from left to right 
 
-True and True
-True and False
+# Here are the three Python logical operators and their truth tables.
 
-True or True
-True or False
+# ## 1. AND Operator (`and`)
 
-not True
+# **Rule:** Both conditions must be TRUE to get TRUE.
 
+# | A | B | A and B |
+# |---|---|---|
+# | TRUE | TRUE | **TRUE** |
+# | TRUE | FALSE | FALSE |
+# | FALSE | TRUE | FALSE |
+# | FALSE | FALSE | FALSE |
 
-False or True or False
+# ## 2. OR Operator (`or`)
 
+# **Rule:** At least one condition must be TRUE to get TRUE.
+
+# | A | B | A or B |
+# |---|---|---|
+# | TRUE | TRUE | **TRUE** |
+# | TRUE | FALSE | **TRUE** |
+# | FALSE | TRUE | **TRUE** |
+# | FALSE | FALSE | FALSE |
+
+# ## 3. NOT Operator (`not`)
+
+# **Rule:** Reverses the Boolean value.
+
+# | A | not A |
+# |---|---|
+# | TRUE | **FALSE** |
+# | FALSE | **TRUE** |
+
+# ---
+
+# ## 4. Quick Revision
+
+# | A | B | AND | OR |
+# |---|---|---|---|
+# | TRUE | TRUE | TRUE | TRUE |
+# | TRUE | FALSE | FALSE | TRUE |
+# | FALSE | TRUE | FALSE | TRUE |
+# | FALSE | FALSE | FALSE | FALSE |
+
+# ### Easy trick to remember 🧠
+
+# - **AND:** Both must be TRUE.
+# - **OR:** At least one must be TRUE.
+# - **NOT:** Reverses TRUE to FALSE and FALSE to TRUE.
+
+# ### Python example
+
+# ```python
+# a = True
+# b = False
+
+# print(a and b)  # False
+# print(a or b)   # True
+# print(not a)    # False
+# ```
+
+# **Interview tip:** Memorise these three truth tables. They are fundamental to Python conditional statements, programming logic and Boolean algebra.
 
 
 
