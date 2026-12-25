@@ -32,7 +32,7 @@ print(type(123))
 print(type(3.14))
 print(type(True))
 
-#type conversion
+#type conversion - converting str to int, int to str, float to str, str to float etc.,
 amount="123"
 expenses="456"
 print("Type of converted string into numbers:", int(amount)+int(expenses))
@@ -78,7 +78,7 @@ end_results=3*3+3/3-3
 print(type(end_results))
 print(int(end_results))
 
-#BMI calculator
+#BMI calculator height in meters and weight in kg
 height=1.65
 weight=84
 square_of_height=height**2
