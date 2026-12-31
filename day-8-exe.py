@@ -66,7 +66,7 @@ def encrypt_or_decode(original_text,shift_number,encode_or_decode):
             global decode_word
             decode_word+=alphabets[shifted_index]
         print(f"Decoded word: {decode_word}")
-    else:print(f"!!!!!!You have neither entered ENCODE or DECODED!!!!!!!!")
+    else:print(f"!!!!!!You have neither entered ENCODE or DECODE value!!!!!!!!")
     
 encrypt_or_decode(original_text=encrypt_text or decode_text,shift_number=encrypt_shift or decode_shift,encode_or_decode=encode_or_decode)
 
