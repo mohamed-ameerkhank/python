@@ -30,9 +30,12 @@ decrypt(original_text=decode_text,shift_number=decode_shift)
 
 ################FUNCTION CODE BELOW######################
 
+# Modulo ensures the shifted index stays within the alphabet range (0–25), wrapping around when it exceeds the limit.
+
 alphabets = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 
              'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
 
+print(len(alphabets))
 encode_or_decode=input("Enter ENCODE or DECODE:").lower()
 encrypted_word=""
 decode_word=""
