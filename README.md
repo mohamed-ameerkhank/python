@@ -1,119 +1,89 @@
-# Python Programming
+# 🐍 Python Programming – 100 Days of Code
 
-A structured journey of learning Python programming from fundamentals to practical problem-solving.
+## 📌 Overview
 
-This repository contains my Python learning notes, hands-on exercises, examples and practice programs.
+Welcome to my Python programming journey!
 
-## 📚 Topics Covered
+This repository documents my learning progress through **100 Days of Code: The Complete Python Pro Bootcamp**, instructed by Dr. Angela Yu.
 
-### 1. Introduction to Python
-- Introduction to Python programming
-- Python installation and environment setup
-- Running Python programs
-- Basic Python syntax
-- Using the `print()` function
+My goal is to develop strong Python programming fundamentals through daily lessons, coding exercises, practical implementations, and projects.
 
-### 2. Variables and Data Types
-- Variables and variable assignment
-- Integer (`int`)
-- Float (`float`)
-- String (`str`)
-- Boolean (`bool`)
-- Lists
-- Tuples
-- Understanding mutable and immutable data types
-- Type conversion
+I will be maintaining this repository throughout my learning journey to document my progress and improve my programming skills.
 
-### 3. Operators in Python
-- Arithmetic operators (`+`, `-`, `*`, `/`, `%`, `//`, `**`)
-- Comparison operators (`==`, `!=`, `>`, `<`, `>=`, `<=`)
-- Assignment operators (`=`, `+=`, `-=`, `*=`, etc.)
-- Logical operators (`and`, `or`, `not`)
-- Membership operators (`in`, `not in`)
-- Identity operators (`is`, `is not`)
-- Bitwise operators (`&`, `|`, `^`, `~`, `<<`, `>>`)
+## 🎯 Learning Objectives
 
-### 4. Conditional Statements
-- `if` statements
-- `if-else` statements
-- `if-elif-else` statements
-- Nested if statements
-- Logical conditions
-- Practical conditional programming exercises
+- Understand Python programming fundamentals.
+- Develop problem-solving and logical thinking skills.
+- Learn Object-Oriented Programming (OOP).
+- Understand Data Structures and Algorithms.
+- Work with APIs, databases, and automation.
+- Develop practical Python projects.
+- Build confidence in writing clean and efficient code.
 
-### 5. Loops
-- Introduction to loops
-- `for` loops
-- `while` loops
-- Using `range()` 
-- Start, stop and step parameters in `range()`
-- Nested loops
-- `break` statement
-- `continue` statement
-- Practical loop exercises
-- Generating even and odd numbers
-- Multiplication tables
-- FizzBuzz programming exercise
+## 🛠️ Technologies & Tools
 
-### 6. Functions
-- Defining functions using `def`
-- Calling functions
-- Parameters and arguments
-- Positional arguments
-- Keyword arguments
-- Default parameters
-- `return` statement
-- Difference between `print()` and `return`
-- Local and global variables
-- Using the `global` keyword
-- Variable-length positional arguments (`*args`)
-- Variable-length keyword arguments (`**kwargs`)
-
-## 🛠️ Tools and Technologies
-
-- Python
+- Python 3
 - Visual Studio Code
 - Git
-- GitLab
+- GitHub
 
-## 🎯 Learning Approach
+## 📚 Course Curriculum
 
-- Learning Python concepts step by step.
-- Practising each concept through hands-on coding.
-- Writing independent Python programs.
-- Maintaining daily coding progress.
-- Using Git for version control.
-- Maintaining this repository with regular updates.
+The following topics are part of my 100-day learning journey.
+
+| Section | Topics |
+|---|---|
+| Python Fundamentals | Variables, Data Types, Operators |
+| Control Flow | Conditional Statements, Loops |
+| Functions | Functions, Parameters, Arguments |
+| Data Structures | Lists, Tuples, Sets, Dictionaries |
+| Strings | String Operations and Manipulation |
+| Error Handling | Exceptions and Debugging |
+| OOP | Classes, Objects, Inheritance, Encapsulation |
+| File Handling | Reading and Writing Files |
+| Data Analysis | Working with Data |
+| Web Development | Flask and Web Applications |
+| APIs | Working with External APIs |
+| Automation | Automating Repetitive Tasks |
+| GUI Development | Building Desktop Applications |
+| Final Projects | Practical Python Applications |
+
+## 📈 Learning is in Progress
+
 
 ## 📂 Repository Structure
 
 ```text
-Python/
+python/
 │
-├── Introduction/
-├── Variables_and_Data_Types/
-├── Operators/
-├── Conditional_Statements/
-├── Loops/
-├── Functions/
+├── README.md
+├── first_program.py
+├── operators.py
+├── conditional_statement.py
 │
-└── README.md
+└── ...
 ```
 
-*Note: The folder structure will evolve as new topics and exercises are added.*
+Additional Python files and projects will be organised as I progress through the course.
 
-## 🚀 Upcoming Topics
+## 🚀 My Goal
 
-1. Complete Functions
-2. Lists, Tuples, Sets and Dictionaries
-3. Strings
-4. Exception Handling
-5. File Handling
-6. Practical Python Problem-Solving
-7. Object-Oriented Programming (OOP)
-8. Data Structures
-9. Algorithms
+My goal is to complete the 100-day Python challenge by consistently practising, implementing concepts, and building real-world projects.
+
+I am particularly interested in applying Python programming to Robotics, Artificial Intelligence, and Machine Learning.
+
+## 📅 Learning Commitment
+
+**Course:** 100 Days of Code – The Complete Python Pro Bootcamp
+
+**Instructor:** Dr. Angela Yu
+
+**Platform:** Udemy
+
+**Status:** In Progress
 
 ---
 
-**Learning by doing, one Python concept at a time.**
+⭐ Learning every day, writing code, making mistakes, and improving one step at a time!
+
+**Happy Coding! 🐍**
