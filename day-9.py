@@ -1,18 +1,18 @@
-# #dictonaries
+#dictonaries
 
-# programming={
-#         "Bug":"Error in a code",
-#         "Function":"Reusable code"
-#         }
+programming={
+        "Bug":"Error in a code",
+        "Function":"Reusable code"
+        }
 
-# print(programming["Bug"])
-# print(programming["Function"])
-# programming["Loop"]="Action of doing something over and over"
-# print(f"Updated Programming Dictonaries:{programming}")
-# programming["Bug"]="A moth in your computer"
-# for key in programming:
-#         print(key)
-#         print(programming[key])
+print(programming["Bug"])
+print(programming["Function"])
+programming["Loop"]="Action of doing something over and over"
+print(f"Updated Programming Dictonaries:{programming}")
+programming["Bug"]="A moth in your computer"
+for key in programming:
+        print(key)
+        print(programming[key])
         
         
         
@@ -26,7 +26,7 @@ student_scores = {
 }
 
 student_grade={}
-
+#iterate through the Dictionary
 for key, value in student_scores.items():
         if value >=91 and value <=100:
                 student_grade[key]="Outstanding"
@@ -38,13 +38,16 @@ for key, value in student_scores.items():
                 student_grade[key]="Fail"
 print(f"New updated dictonary:{student_grade}")
 
-
+#Lists within Dictionary
 fruits={
         "Apple":["Green Apple","Yellow Apple","Blue Apple"],
         "Orange":["Green Orange","Yellow Orange","Blue Orange"]
 }
 
 print(fruits["Apple"][1])
+
+
+#Nested Lists
 
 nested_list=["A","B","C",["D","E","F"]]
 
@@ -54,7 +57,7 @@ print(nested_list[3][0])
 
 print(nested_list[3][1])
 
-
+#Nested Dictionary
 fruits={
         "Apple":["Green Apple","Yellow Apple","Blue Apple"],
         "Orange":["Green Orange","Yellow Orange","Blue Orange"],
