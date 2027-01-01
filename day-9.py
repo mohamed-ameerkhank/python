@@ -24,7 +24,7 @@ student_scores = {
     'Draco': 75, #Acceptable
     'Neville': 60 #Fail
 }
-
+#we can also update the same dictionary in the student_scores and print it 
 student_grade={}
 #iterate through the Dictionary
 for key, value in student_scores.items():
