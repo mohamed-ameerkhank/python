@@ -7,6 +7,7 @@ programming={
 
 print(programming["Bug"])
 print(programming["Function"])
+#update dictonary
 programming["Loop"]="Action of doing something over and over"
 print(f"Updated Programming Dictonaries:{programming}")
 programming["Bug"]="A moth in your computer"
